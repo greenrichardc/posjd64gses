@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2500000
+http://nxtportal.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A68%3A1B%3A52&stream=368109&extension=m3u8
+http://45.158.184.136:8080/play/live.php?mac=00:1A:79:08:E9:E0&stream=928840&extension=m3u8
