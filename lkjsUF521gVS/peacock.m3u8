@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2500000
+http://cf.kalidonts.online/play/live.php?mac=00:1A:79:AA:1D:47&stream=1831717&extension=m3u8
